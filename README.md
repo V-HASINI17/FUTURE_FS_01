@@ -14,9 +14,28 @@ This project was built to act as a professional digital resume to share with rec
 - **Contact API**: Functional contact form powered by an Express backend.
 - **Dynamic Projects Showcase**: Beautiful grid layout to highlight recent work.
 
-## Setup & Local Development
+## 🚀 How to Run
 
-This application is split into two directories: `client/` and `server/`. You will need to start both to run the full application.
+To run this project locally, you will need to start both the backend and the frontend.
+
+### Prerequisites
+- Node.js installed
+- A MongoDB Atlas account (or local MongoDB)
+
+### Quick Start
+1. **Backend**:
+   - `cd server`
+   - `npm install`
+   - Create `.env` (add `MONGO_URI` and `PORT=5000`)
+   - `node server.js`
+2. **Frontend**:
+   - `cd client`
+   - `npm install`
+   - `npm run dev`
+
+---
+
+## Setup & Local Development
 
 ### 1. Backend Server Setup
 1. Open a terminal and navigate to the server folder: `cd server`
