@@ -1,0 +1,98 @@
+VEGESNA HASINI
+7416533449 | vegesnahasini@gmail.com | LinkedIn: Hasini vegesna | GitHub: V-HASINI17
+
+===============================================
+PROFESSIONAL SUMMARY
+===============================================
+Computer Science undergraduate with a strong foundation in Java, Python, C, and Data Structures & Algorithms. Experienced in developing web applications using React, Node.js, Express.js, and MongoDB. Active participant on coding platforms including HackerRank, CodeChef, and LeetCode, with interest in software development, problem solving, and emerging technologies.
+
+===============================================
+EDUCATION
+===============================================
+Sagi Rama Krishna Raju Engineering College                                     2024 – 2028
+B.Tech in Computer Science                                                      CGPA: 9.27/10
+
+Narayana Junior College                                                         2022 – 2024
+Board of Intermediate Education                                               Percentage: 97.1
+
+Narayana (E/M) High School                                                     2021 – 2022
+Board of Secondary Education                                                 Percentage: 96.5
+
+===============================================
+TECHNICAL SKILLS
+===============================================
+Programming Languages: Java, Python, C, JavaScript
+Web Technologies: React.js, Tailwind CSS, HTML5, CSS3, Framer Motion
+Backend: Node.js, Express.js, REST APIs
+Database: MongoDB, Firebase, JDBC
+Tools & Technologies: Git, GitHub, VS Code, Vite, Postman
+Core Concepts: Data Structures, Algorithms, Object Oriented Programming (OOP), System Design
+
+===============================================
+PROJECTS
+===============================================
+Mini CRM Lead Management System
+• Full-stack CRM application for managing leads and customer interactions
+• Tech Stack: React, Node.js, Express.js, MongoDB
+• Features: Real-time updates, Secure authentication, Intuitive dashboard
+
+Aura Cafe Restaurant Website
+• Modern, responsive restaurant website with elegant UI design
+• Tech Stack: React, Tailwind CSS, JavaScript
+• Features: Interactive menu, Smooth navigation, Online ordering
+
+GigSphere - Hyperlocal Gig Marketplace
+• Platform connecting users with local service providers
+• Tech Stack: MERN Stack, Socket.io, Stripe
+• Features: Real-time messaging, Ratings system, Secure payments
+
+EcoCycleHub – Plastic Waste Management Platform
+• Digital platform connecting users with waste collectors
+• Tech Stack: React.js, Express.js, MongoDB, Node.js
+• Features: Eco-product marketplace, Efficient waste management
+
+Online Quiz System
+• Web-based quiz application with dynamic question rendering
+• Tech Stack: HTML5, CSS3, JavaScript
+• Features: Real-time scoring, Instant feedback, Performance analytics
+
+Responsive Calculator
+• Fully functional calculator with DOM manipulation
+• Tech Stack: HTML5, CSS3, JavaScript
+• Features: Real-time calculations, Keyboard support, Polished UI
+
+===============================================
+CODING PROFILES
+===============================================
+HackerRank: 2* in Java, 2* in Python
+CodeChef: Solved multiple problems with 500 difficulty rating
+LeetCode: Practicing Data Structures and Algorithms problems
+GeeksforGeeks: Maintaining streak for 60 days POTD (Problem of the day)
+
+===============================================
+ACHIEVEMENTS AND CERTIFICATIONS
+===============================================
+Prajwalan 2K26 Hackathon
+• Participated and completed backend in App Development domain
+• Project: Hyperlocal Gig Marketplace
+
+Smart India Hackathon (SIH) 2025
+• Participated with project EcoCycleHub
+• Focus: Innovative problem solving for waste management
+
+Quantum Computing Program
+• Enrolled in Qubitech Global Learning Program by Amaravati Quantum Valley (AQV)
+• Studied quantum computing fundamentals
+
+Java Programming Fundamentals (OOP)
+• Simplilearn SkillUp Certification, Nov 2025
+
+CodeChef Certification
+• 500 difficulty rating, Jul 2025
+
+===============================================
+EXTRA-CURRICULAR ACTIVITIES
+===============================================
+Foreign Language Learning: Completed A1-level German
+SRKR Coding Club: Active affiliate, participating in coding workshops and projects
+Creative Skills: Dance - Demonstrates discipline and teamwork

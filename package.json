@@ -1,0 +1,14 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Vegesna Hasini - Premium Developer Portfolio",
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview",
+    "lint": "cd client && npm run lint"
+  },
+  "keywords": ["portfolio", "react", "developer"],
+  "author": "Vegesna Hasini",
+  "license": "MIT"
+}
